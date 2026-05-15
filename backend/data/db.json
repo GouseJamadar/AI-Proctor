@@ -1,0 +1,20 @@
+{
+  "users": [
+    {
+      "name": "gouse",
+      "email": "shahanaz.jamadar07@gmail.com",
+      "password": "gouse_233",
+      "id": 1778598113252
+    }
+  ],
+  "logs": [
+    {
+      "id": 1778598165634,
+      "email": "shahanaz.jamadar07@gmail.com",
+      "timestamp": "2026-05-12T15:02:45.634Z",
+      "time": "8:32:45 pm",
+      "msg": "Candidate Not Visible",
+      "qIndex": 3
+    }
+  ]
+}

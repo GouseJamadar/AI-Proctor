@@ -1,0 +1,13 @@
+{
+  "name": "sentinel-ai-workspace",
+  "version": "1.0.0",
+  "description": "Root workspace to run frontend and backend simultaneously",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:frontend\" \"npm run dev:backend\"",
+    "dev:frontend": "npm run dev --prefix frontend",
+    "dev:backend": "cd backend && npx nodemon server.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
